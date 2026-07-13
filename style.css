@@ -70,6 +70,7 @@
     }
 
     body {
+        width: 100%;
         overflow-x: hidden;
         font-family: Arial, sans-serif;
         margin: 0;
