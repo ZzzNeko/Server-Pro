@@ -14,6 +14,17 @@
 
         justify-content: center;
     }
+    .form-container {
+        width: 95%;
+        padding: 15px;
+    }
+    .form-row {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .form-group {
+        width: 100%;
+    }
 }
 
 * {
@@ -45,7 +56,8 @@ body {
 
 .form-row {
     display: flex;
-    gap: 30px;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
 
@@ -127,8 +139,10 @@ body {
 }
 
 .form-container {
-    width: 50px;
+    width: 50%;
+    max-width: 700px;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .logo {
