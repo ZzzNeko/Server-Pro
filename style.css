@@ -14,8 +14,6 @@
 
         justify-content: center;
     }
-
-
 }
 
 * {
@@ -25,7 +23,6 @@
 img {
     max-width: 100%;
     height: auto;
-
 }
 
 
@@ -130,7 +127,7 @@ body {
 }
 
 .form-container {
-    width: 50%;
+    width: 50px;
     margin: 0 auto;
 }
 
