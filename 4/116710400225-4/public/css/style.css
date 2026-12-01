@@ -1,0 +1,191 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+fieldset {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+nav {
+    margin-bottom: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #0066cc;
+    font-weight: bold;
+}
+
+.resistor-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#resistorImg {
+    width: 100%;
+    display: block;
+    position: relative;
+    z-index: 10;
+}
+
+.band-overlay {
+    position: absolute;
+    border-radius: 2px;
+    display: none;
+
+
+    background-image: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.45) 0%,
+            rgba(255, 255, 255, 0.3) 25%,
+            rgba(0, 0, 0, 0) 50%,
+            rgba(0, 0, 0, 0.5) 100%);
+}
+
+.mode-4 .overlay-1 {
+    left: 12%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-4 .overlay-2 {
+    left: 31%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-4 .overlay-4 {
+    left: 48%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-4 .overlay-5 {
+    left: 80%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-5 .overlay-1 {
+    left: 12%;
+    width: 8%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-5 .overlay-2 {
+    left: 30%;
+    width: 7%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-5 .overlay-3 {
+    left: 37%;
+    width: 7%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-5 .overlay-4 {
+    left: 48%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-5 .overlay-5 {
+    left: 80%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-6 .overlay-1 {
+    left: 12%;
+    width: 8%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-6 .overlay-2 {
+    left: 30%;
+    width: 7%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-6 .overlay-3 {
+    left: 37%;
+    width: 7%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-6 .overlay-4 {
+    left: 47%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-6 .overlay-5 {
+    left: 62%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-6 .overlay-6 {
+    left: 80%;
+    width: 10%;
+    top: 0%;
+    height: 100%;
+}
+
+.mode-4 .overlay-3,
+.mode-4 .overlay-6,
+.mode-5 .overlay-6 {
+    display: none !important;
+}
+
+.controls-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.band-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.color-box {
+    width: 50px;
+    height: 20px;
+    border: 1px solid #333;
+    border-radius: 3px;
+    background-color: transparent;
+}
+
+.band-select {
+    padding: 3px;
+    font-size: 13px;
+}
+
+#resultText {
+    text-align: center;
+    color: #222;
+    margin-top: 25px;
+}

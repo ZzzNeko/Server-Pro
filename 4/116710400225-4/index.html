@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resistor Calculator</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <fieldset>
+        <legend>Resistor Calculator</legend>
+        <nav>
+            <a href="#" id="link4Band">4 Band</a> |
+            <a href="#" id="link5Band">5 Band</a> |
+            <a href="#" id="link6Band">6 Band</a>
+        </nav>
+
+        <div class="resistor-wrapper mode-4">
+            <img id="resistorImg" src="./image/4band.png" alt="Resistor">
+            <div class="band-overlay overlay-1" id="overlay1"></div>
+            <div class="band-overlay overlay-2" id="overlay2"></div>
+            <div class="band-overlay overlay-3" id="overlay3"></div>
+            <div class="band-overlay overlay-4" id="overlay4"></div>
+            <div class="band-overlay overlay-5" id="overlay5"></div>
+            <div class="band-overlay overlay-6" id="overlay6"></div>
+        </div>
+
+        <h2 id="resultText">Resistance: -- Ω</h2>
+
+        <div id="controlsContainer" class="controls-container">
+            <div class="band-col" id="col1">
+                <div class="color-box" id="color1"></div>
+                <select id="band1" class="band-select">
+                    <option value="0">Black (0)</option>
+                    <option value="1" selected>Brown (1)</option>
+                    <option value="2">Red (2)</option>
+                    <option value="3">Orange (3)</option>
+                    <option value="4">Yellow (4)</option>
+                    <option value="5">Green (5)</option>
+                    <option value="6">Blue (6)</option>
+                    <option value="7">Violet (7)</option>
+                    <option value="8">Gray (8)</option>
+                    <option value="9">White (9)</option>
+                </select>
+            </div>
+
+            <div class="band-col" id="col2">
+                <div class="color-box" id="color2"></div>
+                <select id="band2" class="band-select">
+                    <option value="0" selected>Black (0)</option>
+                    <option value="1">Brown (1)</option>
+                    <option value="2">Red (2)</option>
+                    <option value="3">Orange (3)</option>
+                    <option value="4">Yellow (4)</option>
+                    <option value="5">Green (5)</option>
+                    <option value="6">Blue (6)</option>
+                    <option value="7">Violet (7)</option>
+                    <option value="8">Gray (8)</option>
+                    <option value="9">White (9)</option>
+                </select>
+            </div>
+
+            <div class="band-col" id="col3">
+                <div class="color-box" id="color3"></div>
+                <select id="band3" class="band-select">
+                    <option value="0">Black (0)</option>
+                    <option value="1">Brown (1)</option>
+                    <option value="2">Red (2)</option>
+                    <option value="3">Orange (3)</option>
+                    <option value="4">Yellow (4)</option>
+                    <option value="5">Green (5)</option>
+                    <option value="6">Blue (6)</option>
+                    <option value="7">Violet (7)</option>
+                    <option value="8">Gray (8)</option>
+                    <option value="9">White (9)</option>
+                </select>
+            </div>
+
+            <div class="band-col" id="col4">
+                <div class="color-box" id="color4"></div>
+                <select id="band4" class="band-select">
+                    <option value="1">Black (x1)</option>
+                    <option value="10" selected>Brown (x10)</option>
+                    <option value="100">Red (x100)</option>
+                    <option value="1000">Orange (x1k)</option>
+                    <option value="10000">Yellow (x10k)</option>
+                    <option value="100000">Green (x100k)</option>
+                    <option value="1000000">Blue (x1M)</option>
+                    <option value="0.1">Gold (x0.1)</option>
+                    <option value="0.01">Silver (x0.01)</option>
+                </select>
+            </div>
+
+            <div class="band-col" id="col5">
+                <div class="color-box" id="color5"></div>
+                <select id="band5" class="band-select">
+                    <option value="1">Brown (±1%)</option>
+                    <option value="2">Red (±2%)</option>
+                    <option value="0.5">Green (±0.5%)</option>
+                    <option value="0.25">Blue (±0.25%)</option>
+                    <option value="0.1">Violet (±0.1%)</option>
+                    <option value="0.05">Gray (±0.05%)</option>
+                    <option value="5" selected>Gold (±5%)</option>
+                    <option value="10">Silver (±10%)</option>
+                    <option value="20">None (±20%)</option>
+                </select>
+            </div>
+
+            <div class="band-col" id="col6">
+                <div class="color-box" id="color6"></div>
+                <select id="band6" class="band-select">
+                    <option value="100 ppm/K">Brown (100 ppm/K)</option>
+                    <option value="50 ppm/K">Red (50 ppm/K)</option>
+                    <option value="15 ppm/K">Orange (15 ppm/K)</option>
+                    <option value="25 ppm/K">Yellow (25 ppm/K)</option>
+                    <option value="10 ppm/K">Blue (10 ppm/K)</option>
+                    <option value="5 ppm/K">Violet (5 ppm/K)</option>
+                </select>
+            </div>
+        </div>
+    </fieldset>
+    <script src="./js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,18 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+}
+
+button {
+  margin: 4px;
+  padding: 6px 10px;
+}
+
+.product-item {
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+.product-item:hover {
+  text-decoration: underline;
+}

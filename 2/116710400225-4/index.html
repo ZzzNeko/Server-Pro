@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wave-Word</title>
+</head>
+<body style="background-color: #fbfdff;">
+    <fieldset style="max-width: 400px; border: 2px solid #333; border-radius: 10px; padding: 16px; margin: 0 auto;">
+        <legend style="margin: auto;">WAVE</legend>
+        <label style="font-size: 20px;" for="wordInput">Input</label><br><br>
+        <input style="border: none; outline: none;border: 1px solid #000000;; padding: 8px;width: 100%;box-sizing: border-box;"  type="text" id="wordInput"><br><br>
+        <br>
+        <button style="cursor: pointer; border-radius: 10px; display: flex;justify-content: center;border: none;background-color: #008ae6;padding: 10px 20px;color: white;margin: auto;" id="waveBt" type="submit">Submit</button>
+        <br>
+        <div id="output"></div>
+
+
+    </fieldset>
+    
+    <script src="wave.js"></script>
+    <script>
+        document.getElementById("waveBt").addEventListener("click", () =>{
+          const input = document.getElementById("wordInput").value;  
+            const output = document.getElementById("output");
+
+            if(!/^[a-z]+$/.test(input)){   
+                output.innerHTML = "**Enter only a-z no spaces.";
+                return;
+            }
+              const result = wave(input);
+                output.innerHTML = JSON.stringify(result, null, 2);
+        });
+    </script>
+</body>
+</html>

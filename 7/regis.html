@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>สมัครสมาชิก</title>
+</head>
+<body>
+<h2>สมัครสมาชิก</h2>
+<form method="post" action="register.php" onsubmit="return checkPass()">
+<p>Username: <input type="text" name="username" maxlength="50" required></p>
+<p>Password: <input type="password" name="password" id="password" pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}" title="ต้องมีอย่างน้อย 8 ตัว มีตัวเลข ตัวพิมพ์ใหญ่ และตัวพิมพ์เล็กอย่างละ 1 ตัว" required></p>
+<p>ยืนยัน Password: <input type="password" name="confirm" id="confirm" required></p>
+<p>ชื่อ: <input type="text" name="firstname" required></p>
+<p>นามสกุล: <input type="text" name="lastname" required></p>
+<p>เพศ:
+<label><input type="radio" name="gender" value="ชาย" required> ชาย</label>
+<label><input type="radio" name="gender" value="หญิง"> หญิง</label>
+<label><input type="radio" name="gender" value="อื่นๆ"> อื่นๆ</label>
+</p>
+<p>อายุ: <input type="number" name="age" min="1" max="120" required></p>
+<p>จังหวัด: <select name="province" id="province" required><option value="">-- เลือกจังหวัด --</option></select></p>
+<p>อีเมล์: <input type="email" name="email" required></p>
+<p><button type="submit">สมัครสมาชิก</button> <a href="index.html">กลับ</a></p>
+</form>
+<script>
+var provinces = ["กรุงเทพมหานคร","กระบี่","กาญจนบุรี","กาฬสินธุ์","กำแพงเพชร","ขอนแก่น","จันทบุรี","ฉะเชิงเทรา","ชลบุรี","ชัยนาท","ชัยภูมิ","ชุมพร","เชียงราย","เชียงใหม่","ตรัง","ตราด","ตาก","นครนายก","นครปฐม","นครพนม","นครราชสีมา","นครศรีธรรมราช","นครสวรรค์","นนทบุรี","นราธิวาส","น่าน","บึงกาฬ","บุรีรัมย์","ปทุมธานี","ประจวบคีรีขันธ์","ปราจีนบุรี","ปัตตานี","พระนครศรีอยุธยา","พังงา","พัทลุง","พิจิตร","พิษณุโลก","เพชรบุรี","เพชรบูรณ์","แพร่","พะเยา","ภูเก็ต","มหาสารคาม","มุกดาหาร","แม่ฮ่องสอน","ยโสธร","ยะลา","ร้อยเอ็ด","ระนอง","ระยอง","ราชบุรี","ลพบุรี","ลำปาง","ลำพูน","เลย","ศรีสะเกษ","สกลนคร","สงขลา","สตูล","สมุทรปราการ","สมุทรสงคราม","สมุทรสาคร","สระแก้ว","สระบุรี","สิงห์บุรี","สุโขทัย","สุพรรณบุรี","สุราษฎร์ธานี","สุรินทร์","หนองคาย","หนองบัวลำภู","อ่างทอง","อำนาจเจริญ","อุดรธานี","อุตรดิตถ์","อุทัยธานี","อุบลราชธานี"];
+var sel = document.getElementById("province");
+provinces.forEach(function (p) {
+  var o = document.createElement("option");
+  o.value = p;
+  o.textContent = p;
+  sel.appendChild(o);
+});
+function checkPass() {
+  if (document.getElementById("password").value !== document.getElementById("confirm").value) {
+    alert("รหัสผ่านไม่ตรงกัน");
+    return false;
+  }
+  return true;
+}
+</script>
+</body>
+</html>

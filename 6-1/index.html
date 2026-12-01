@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>สมาคมใหหนำแห่งประเทศไทย</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <header class="bg-lightblue">
+      <img src="./logo/logo.png" alt="Logo" class="logo" />
+      <h1 class="logo-text">สมาคมใหหนำแห่งประเทศไทย</h1>
+      <nav class="nav-links">
+        <ul>
+          <a class="nav-link" href="#">เข้าสู่ระบบ</a>
+          <a class="nav-link" href="#">สมัครสมาชิก</a>
+          <a class="nav-link" href="#">****</a>
+          <a class="nav-link" href="#">*****</a>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <fieldset
+          class="form-container"
+          style="
+            border-radius: 15px;
+            border: 2px solid #ccc;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+          "
+        >
+          <legend style="font-size: 20px; font-weight: bold">
+            สมัครสมาชิก
+          </legend>
+          <form action="data.php" method="post" enctype="multipart/form-data">
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="name">ชื่อไทย:</label>
+                <input
+                  type="text"
+                  oninput="
+                    this.value = this.value.replace(/[^\u0E00-\u0E7F\s]/g, '')
+                  "
+                  id="name"
+                  name="name"
+                />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="chinese-name"
+                  >ชื่อจีน:</label
+                >
+                <input
+                  type="text"
+                  oninput="
+                    this.value = this.value.replace(/[^\u4E00-\u9FFF\s]/g, '')
+                  "
+                  id="chinese-name"
+                  name="chinese-name"
+                />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="birthdate"
+                  >วันเดือนปีเกิด:</label
+                >
+                <input type="date" id="birthdate" name="birthdate" />
+              </div>
+
+              <div class="form-group">
+                <label style="font-weight: bold" for="age">อายุ:</label>
+                <input
+                  type="number"
+                  id="age"
+                  name="age"
+                  min="0"
+                  placeholder="ปี"
+                />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="country">สัญชาติ:</label>
+                <select id="country" name="country">
+                  <option value="thai">ไทย</option>
+                  <option value="chinese">จีน</option>
+                  <option value="other">อื่น ๆ</option>
+                </select>
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="identification"
+                  >เลขประจำตัวประชาชน/ใบสำคัญคนต่างด้าว/บัตรข้าราชการ:</label
+                >
+                <input type="text" id="identification" name="identification" />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="Issued"
+                  >ซึ่งออกให้โดย:</label
+                >
+                <input type="text" id="Issued" name="Issued" />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="Issued-date"
+                  >เมื่อวันที่:</label
+                >
+                <input type="date" id="Issued-date" name="Issued-date" />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="Issued-end"
+                  >สิ้นสุดวันที่:</label
+                >
+                <input type="date" id="Issued-end" name="Issued-end" />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="address">ที่อยู่:</label>
+                <input
+                  type="text"
+                  id="address"
+                  name="address"
+                  placeholder="บ้านเลขที่, หมู่, ซอย, ถนน, แขวง/ตำบล, เขต/อำเภอ, จังหวัด "
+                />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="sendpostal-code"
+                  >รหัสไปรษณีย์:</label
+                >
+                <input
+                  type="text"
+                  id="sendpostal-code"
+                  name="sendpostal-code"
+                />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="phone"
+                  >เบอร์โทรศัพท์:</label
+                >
+                <input type="tel" id="phone" name="phone" />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="fax">โทรสาร:</label>
+                <input type="text" id="fax" name="fax" />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="destination"
+                  >ส่งเอกสารไปถึง:</label
+                >
+                <input
+                  type="text"
+                  id="destination"
+                  name="destination"
+                  placeholder="กรอกสถานที่ที่ต้องการให้ส่งเอกสาร"
+                />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="postal-code"
+                  >รหัสไปรษณีย์:</label
+                >
+                <input type="text" id="postal-code" name="postal-code" />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="job">อาชีพ:</label>
+                <input type="text" id="job" name="job" />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="position">ตำแหน่ง:</label>
+                <input type="text" id="position" name="position" />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="company"
+                  >ชื่อบริษัท/ที่อยู่:</label
+                >
+                <input type="text" id="company" name="company" />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="company-postal-code"
+                  >รหัสไปรษณีย์:</label
+                >
+                <input
+                  type="text"
+                  id="company-postal-code"
+                  name="company-postal-code"
+                />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="company-phone"
+                  >โทรศัพท์:</label
+                >
+                <input type="tel" id="company-phone" name="company-phone" />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="company-fax"
+                  >โทรสาร:</label
+                >
+                <input type="text" id="company-fax" name="company-fax" />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="ethnicity"
+                  >ภูมิลำเนาบรรพบุรุษ:</label
+                >
+                <input type="text" id="ethnicity" name="ethnicity" />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div class="form-group">
+                <label style="font-weight: bold" for="father-name"
+                  >ชื่อบิดา:</label
+                >
+                <input type="text" id="father-name" name="father-name" />
+              </div>
+              <div class="form-group">
+                <label style="font-weight: bold" for="mother-name"
+                  >ชื่อมารดา:</label
+                >
+                <input type="text" id="mother-name" name="mother-name" />
+              </div>
+            </div>
+            <br />
+            <div class="form-row">
+              <div>
+                <label style="font-weight: bold" for="associate-member"
+                  >ขอสมัครเป็นสมาชิกสมาคมประเภท:</label
+                >
+                <input
+                  type="radio"
+                  id="associate-member"
+                  name="member"
+                  value="associate"
+                />
+                <span
+                  >สมาชิกสมทบ ลงทะเบียนครั้งเเรก 100 บาท และบำรุงสมาคม 500 บาท
+                  รวม 600 บาท</span
+                >
+                <div>
+                  <br />
+                  <label style="font-weight: bold" for="ordinary-member"
+                    >ขอสมัครเป็นสมาชิกสมาคมประเภท:</label
+                  >
+                  <input
+                    type="radio"
+                    id="ordinary-member"
+                    name="member"
+                    value="ordinary"
+                  />
+                  <span
+                    >สมาชิกสามัญ ลงทะเบียนครั้งเเรก 100 บาท และบำรุงสมาคม 1,000
+                    บาท รวม 1,100 บาท</span
+                  >
+                </div>
+              </div>
+            </div>
+            <br />
+
+            <section>
+              <p>
+                ข้าพเจ้าได้รับข้อบังคับของสมาคมฯ
+                และได้ทราบรายละเอียดในข้อบังคับโดยตลอดดีเเล้วขอรับรองว่า
+                จะยึดถือเเละปฏิบัติตามระเบียบข้อบังคับของสมาคมฯ
+                และกฎหมายของบ้านเมืองโดยเคร่งครัด
+              </p>
+              <div class="form-row">
+                <div class="form-upload">
+                  <label style="font-weight: bold" for="img"
+                    >อัปโหลดรูปถ่าย 1 นิ้ว:</label
+                  >
+                  <input
+                    type="file"
+                    id="img"
+                    name="img"
+                    class="file-input"
+                    hidden
+                    onchange="
+                      document.getElementById('img-file-name').textContent =
+                        this.files.length
+                          ? this.files[0].name
+                          : 'ยังไม่ได้เลือกไฟล์'
+                    "
+                  />
+                  <label for="img" class="file-input-label">
+                    <img
+                      class="file-input-icon"
+                      style="width: 50px; height: 50px"
+                      src="./logo/upload.png"
+                      alt=""
+                    />
+                  </label>
+                  <span id="img-file-name" class="file-input-text"
+                    >ยังไม่ได้เลือกไฟล์</span
+                  >
+                </div>
+              </div>
+              <br />
+              <div class="form-row">
+                <label style="font-weight: bold" for="signature"
+                  >ผู้สมัครลงชื่อ:</label
+                >
+                <input
+                  style="outline: none"
+                  type="text"
+                  id="signature"
+                  name="signature"
+                  class="form-border-bottom"
+                />
+              </div>
+            </section>
+            <br />
+            <div class="inline-form-row">
+              <span class="form-label" style="font-weight: bold"
+                >ผู้รับรองสมาชิกสามัญเลขที่:</span
+              >
+
+              <div class="serial-box-container">
+                <div class="input-sub-group">
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                </div>
+
+                <span class="divider">-</span>
+
+                <div class="input-sub-group">
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                </div>
+
+                <span class="divider">-</span>
+
+                <div class="input-sub-group">
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                </div>
+
+                <span class="divider">-</span>
+
+                <div class="input-sub-group">
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor1_no[]"
+                  />
+                </div>
+              </div>
+
+              <div class="inline-form-row">
+                <span
+                  class="form-label"
+                  style="margin-bottom: -10px; font-weight: bold"
+                  >ผู้รับรองลงชื่อ:</span
+                >
+                <div class="serial-box-container">
+                  <div class="input-sub-group">
+                    <input
+                      class="form-border-bottom"
+                      style="margin-bottom: -10px; outline: none"
+                      type="text"
+                      id="guarantor1-signature"
+                      name="guarantor1-signature"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="inline-form-row">
+              <span class="form-label" style="font-weight: bold"
+                >ผู้รับรองสมาชิกสามัญเลขที่:</span
+              >
+
+              <div class="serial-box-container">
+                <div class="input-sub-group">
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                </div>
+
+                <span class="divider">-</span>
+
+                <div class="input-sub-group">
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                </div>
+
+                <span class="divider">-</span>
+
+                <div class="input-sub-group">
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                </div>
+
+                <span class="divider">-</span>
+
+                <div class="input-sub-group">
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                  <input
+                    type="text"
+                    maxlength="1"
+                    class="box"
+                    name="guarantor2_no[]"
+                  />
+                </div>
+              </div>
+              <div class="inline-form-row">
+                <span
+                  class="form-label"
+                  style="margin-bottom: -10px; font-weight: bold"
+                  >ผู้รับรองลงชื่อ:</span
+                >
+                <div class="serial-box-container">
+                  <div class="input-sub-group">
+                    <input
+                      class="form-border-bottom"
+                      style="margin-bottom: -10px; outline: none"
+                      type="text"
+                      id="guarantor2-signature"
+                      name="guarantor2-signature"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-upload">
+                <label style="font-weight: bold" for="slip"
+                  >แนปสลิปการโอน:</label
+                >
+
+                <input
+                  type="file"
+                  id="slip"
+                  name="slip"
+                  class="file-input"
+                  hidden
+                  onchange="
+                    document.getElementById('file-name').textContent = this
+                      .files.length
+                      ? this.files[0].name
+                      : 'ยังไม่ได้เลือกไฟล์'
+                  "
+                />
+
+                <label for="slip" class="file-input-label">
+                  <img
+                    class="file-input-icon"
+                    style="width: 50px; height: 50px"
+                    src="./logo/upload.png"
+                    alt=""
+                  />
+                </label>
+
+                <span id="file-name" class="file-input-text"
+                  >ยังไม่ได้เลือกไฟล์</span
+                >
+              </div>
+            </div>
+            <p>
+              โปรดกรุณาชำระเงินค่าสมัครสมาชิกใหม่ผ่านธนาคารกสิกรไทย
+              โดยนำสลิปการโอนตัวจริงเเนบมาพร้อมแบบฟอร์มการสมัคร
+            </p>
+            <p style="font-size: 20px">
+              ธนาคารไทยพาณิชย์ สาขาสุรวงศ์ ชื่อบัญชี : สมาคมใหหนำแห่งประเทศไทย
+              เลขบัญชี: 064-238610-5
+            </p>
+            <div class="button-container">
+              <input type="submit" value="ส่งแบบฟอร์ม" />
+            </div>
+          </form>
+        </fieldset>
+      </section>
+    </main>
+    <br /><br /><br />
+    <footer class="footer">
+      <div class="footer-content">
+        <p>สมาคมใหหนำแห่งประเทศไทย</p>
+        <p>
+          324 ถนนสุรวงศ์ แขวง/ตำบล สี่พระยา เขต/อำเภอ บางรัก กรุงเทพมหานคร 10500
+        </p>
+        <p>โทรศัพท์: 02-631-5480 | โทรสาร: 02-233-9127</p>
+      </div>
+    </footer>
+  </body>
+</html>

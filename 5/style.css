@@ -1,0 +1,245 @@
+@media (max-width: 600px) {
+    header.bg-lightblue {
+        flex-direction: column;
+        text-align: center;
+
+    }
+
+    .logo-text {
+        font-size: 16px;
+        margin-top: 5px;
+    }
+
+    .nav-link {
+
+        justify-content: center;
+    }
+
+    .form-container {
+        .form-container {
+            width: 95%;
+            padding: 15px;
+        }
+
+        .form-row {
+            flex-direction: column;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .form-group {
+            width: 100%;
+        }
+
+        .inline-form-row {
+            flex-wrap: wrap;
+        }
+
+        .serial-box-container {
+            flex-wrap: wrap;
+        }
+    }
+    .form-group{
+        flex: 0;
+        display: flex;
+
+    }
+}
+
+    * {
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+
+
+
+    header.bg-lightblue {
+        background-color: rgb(173, 229, 248);
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        padding: 10px 20px;
+        box-sizing: border-box;
+    }
+
+    body {
+        width: 100%;
+        overflow-x: hidden;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #e1f5ff;
+    }
+
+    .form-row {
+        display: flex;
+        gap: 10px;
+    }
+
+
+    .inline-form-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 15px;
+    }
+
+
+    .form-label {
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+
+    .serial-box-container {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+
+
+    .input-sub-group {
+        display: flex;
+    }
+
+
+    .input-sub-group input.box {
+        width: 32px;
+        height: 40px;
+        text-align: center;
+        font-size: 18px;
+        border: 1px solid #7f7f7f;
+        margin-right: -1px;
+        box-sizing: border-box;
+        padding: 0;
+        outline: none;
+    }
+
+    .input-sub-group input.bx {
+        width: 200px;
+        height: 25px;
+
+    }
+
+
+
+    .input-sub-group input.box:last-child {
+        margin-right: 0;
+    }
+
+
+    .divider {
+        font-size: 20px;
+        font-weight: bold;
+        color: #000;
+        user-select: none;
+    }
+
+    .form-group {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .form-group input {
+        padding: 8px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form-group select {
+        flex: 1;
+        padding: 8px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .form-container {
+        width: 90%;
+        max-width: 700px;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    .logo {
+        width: 100px;
+        height: auto;
+        margin: 0;
+    }
+
+    .logo-text {
+        margin: 0;
+        font-size: 18px;
+        flex: 1;
+    }
+
+    .nav-links {
+        margin: 0;
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .nav-link {
+        text-decoration: none;
+        color: #000;
+
+    }
+
+    .form-border-bottom {
+        border: none;
+        border-bottom: 1px solid #000;
+    }
+
+    .button-container {
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    input[type="submit"] {
+        padding: 10px 20px;
+        font-size: 16px;
+        background-color: #007bff;
+        color: #fff;
+        border: none;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+    .button-container input[type="submit"]:hover {
+        background-color: #0056b3;
+    }
+
+    .file-input-label {
+        padding: 10px 20px;
+        font-size: 16px;
+        background-color: none;
+        color: #000000;
+        border: none;
+        cursor: pointer;
+    }
+
+    .form-upload {
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+    }
+
+    .footer-content {
+        text-align: center;
+        font-size: 15px;
+    }
+
+    .footer {
+        background-color: #f1f1f1;
+        padding: 20px 0;
+        bottom: 0;
+        width: 100%;
+    }
